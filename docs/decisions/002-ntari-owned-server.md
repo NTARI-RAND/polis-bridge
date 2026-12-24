@@ -2,7 +2,7 @@
 
 # 002: An NTARI-owned server from government surplus
 
-- **Status:** proposed, for the founder board alongside Gate 1
+- **Status:** proposed, never decided. The bridge's part ended on 2026-12-23 ([decision 003](003-retire-polis-bridge.md))
 - **Proposed by:** Jodson Graves (maintainer), 2026-10-12
 - **Replaces:** the hosting recommendation in R6 (`docs/research/R6-hosting.md`), which proposed renting a server (a VPS)
 - **Scope:** wider than the bridge. It is NTARI's first general-purpose server, and the bridge is its first tenant.
