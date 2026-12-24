@@ -2,7 +2,9 @@
 
 # polis-bridge
 
-**Status: bootstrap (Phase 0). Nothing runs yet.**
+**Status: retired on 2026-12-23. Do not deploy or build on this.** The bridge was never built. It would have checked Slack accounts, not distinct people, so one person with several accounts on the roll could have voted several times. See [decision 003](docs/decisions/003-retire-polis-bridge.md).
+
+The rest of this page describes the project as it was planned.
 
 polis-bridge connects NTARI's Slack workspace to a self-hosted [Pol.is](https://github.com/compdemocracy/polis) conversation:
 
